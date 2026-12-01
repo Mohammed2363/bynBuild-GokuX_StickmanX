@@ -296,16 +296,16 @@ class StickmanFighter : ApplicationAdapter() {
 
         shapes.begin(ShapeRenderer.ShapeType.Line)
         shapes.color = main
-        shapes.line(cx, base + 62f, cx, base + 29f, 4f)
+        shapes.line(cx, base + 62f, cx, base + 29f)
         if (f.isPlayer && f.attackTimer > 0f) {
-            shapes.line(cx, base + 54f, cx + f.facing * 43f, base + 48f, 4f)
-            shapes.line(cx, base + 48f, cx + f.facing * 70f, base + 53f, 3f)
+            shapes.line(cx, base + 54f, cx + f.facing * 43f, base + 48f)
+            shapes.line(cx, base + 48f, cx + f.facing * 70f, base + 53f)
         } else {
-            shapes.line(cx, base + 54f, cx - 18f, base + 39f + armSwing, 4f)
-            shapes.line(cx, base + 54f, cx + 18f, base + 39f - armSwing, 4f)
+            shapes.line(cx, base + 54f, cx - 18f, base + 39f + armSwing)
+            shapes.line(cx, base + 54f, cx + 18f, base + 39f - armSwing)
         }
-        shapes.line(cx, base + 29f, cx - 15f + phase, base + 3f, 4f)
-        shapes.line(cx, base + 29f, cx + 15f - phase, base + 3f, 4f)
+        shapes.line(cx, base + 29f, cx - 15f + phase, base + 3f)
+        shapes.line(cx, base + 29f, cx + 15f - phase, base + 3f)
         shapes.end()
 
         // Health bars above enemies.
