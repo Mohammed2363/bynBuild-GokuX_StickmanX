@@ -33,6 +33,9 @@ android {
 
 dependencies {
     implementation(project(":core"))
+    // The Android launcher compiles against LibGDX Application/ApplicationListener types.
+    // core currently uses implementation(), so expose gdx directly to this module too.
+    implementation("com.badlogicgames.gdx:gdx:1.13.1")
     implementation("com.badlogicgames.gdx:gdx-backend-android:1.13.1")
     implementation("com.badlogicgames.gdx:gdx-platform:1.13.1:natives-armeabi-v7a")
     implementation("com.badlogicgames.gdx:gdx-platform:1.13.1:natives-arm64-v8a")
